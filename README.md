@@ -24,18 +24,13 @@ I enjoy turning ideas into functional applications, working across frontend and 
 
 ---
 
-### `$ tech-stack`
-
-**Languages & Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,html,css,flutter,dart" alt="Languages and frameworks" />
-</p>
-
-**Tools & Technologies**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vite,aws,linux,docker,vscode" alt="Tools and technologies" />
+<p align="center">
+  <img height="165"
+    src="https://gitshine.com/api?username=ryuzenc&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub statistics" />
+  <img height="165"
+    src="https://gitshine.com/api/top-langs/?username=ryuzenc&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+    alt="Top languages" />
 </p>
 
 ---
