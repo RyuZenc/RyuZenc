@@ -1,5 +1,5 @@
 
-# Hey, I'm Dhimas (Zenc) 👋
+# Hey, I'm Zenc 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=5D9CFF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Building+things+for+the+web;Always+exploring+new+technologies" alt="Typing SVG" />
