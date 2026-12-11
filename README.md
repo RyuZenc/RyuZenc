@@ -80,6 +80,7 @@ My interests span both frontend and backend development, from designing user int
   <a href="mailto:bs.zenc@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  [![RyuZenc's GitHub stats](https://gitshine.com/card/RyuZenc)](https://gitshine.com/stats/RyuZenc)
 </p>
 
 <p align="center">
