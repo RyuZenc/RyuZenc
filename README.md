@@ -1,27 +1,33 @@
 
-# Hey, I'm Dhimas (Zenc) 👋
+# Dhxms 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=5D9CFF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Building+things+for+the+web;Always+exploring+new+technologies" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Code.+Build.+Experiment.;Turning+ideas+into+reality.;Always+learning+something+new." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ryuzenc&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ryuzenc&style=flat-square&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
 ### `$ whoami`
 
-Computer Science graduate interested in building web applications and exploring different areas of technology.
+```yaml
+username: Dhxms
+alias: Zenc
+occupation: Developer
+interests:
+  - Full-Stack Development
+  - Backend Engineering
+  - Frontend Development
+  - System Architecture
+philosophy: Learn, Build, Experiment, Repeat.
+```
 
-I enjoy turning ideas into functional applications, working across frontend and backend development, and figuring out how things work under the hood.
+I enjoy building things for the web, exploring different technologies, and understanding how systems work behind the scenes.
 
-- 💻 Full-Stack Web Development
-- ⚙️ Laravel, React, TypeScript & JavaScript
-- 🌱 Software architecture, APIs & system development
-- 🔧 IT infrastructure & technical support
-- 🚀 Always building, experimenting, and improving.
+From crafting user interfaces to developing APIs and managing databases, I like working across different parts of the development process.
 
 ---
 
@@ -33,45 +39,48 @@ I enjoy turning ideas into functional applications, working across frontend and 
   <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,html,css,flutter,dart" alt="Languages and frameworks" />
 </p>
 
-**Tools & Technologies**
+**Database & Infrastructure**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vite,aws,linux,docker,vscode" alt="Tools and technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,aws,linux,docker" alt="Database and infrastructure" />
+</p>
+
+**Development Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vite,vscode" alt="Development tools" />
 </p>
 
 ---
 
-### `$ github-stats`
+### `$ github-activity`
 
 <p align="center">
-  <img height="165" src="https://gitshine.com/api?username=ryuzenc&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://gitshine.com/api/top-langs/?username=ryuzenc&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=ryuzenc&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <a href="https://gitshine.com/stats/ryuzenc">
+    <img src="https://gitshine.com/card/ryuzenc?theme=tokyonight" width="100%" alt="Dhxms GitHub statistics" />
+  </a>
 </p>
 
 ---
 
-### `$ find-me`
+### `$ connect`
 
 <p align="center">
   <a href="https://linkedin.com/in/dhimasadmaja">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://twitter.com/ryu_zenc">
-    <img src="https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="mailto:bs.zenc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  <i>"Building things, breaking things, learning along the way."</i>
+  <i>"Make it work. Make it better. Keep building."</i>
 </p>
 
 <p align="center">
-  <sub>Made with curiosity and caffeine.</sub>
+  <sub>Dhxms © 2026</sub>
 </p>
