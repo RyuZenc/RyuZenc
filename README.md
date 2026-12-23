@@ -2,7 +2,7 @@
 # Dhxms 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Code.+Build.+Experiment.;Turning+ideas+into+reality.;Always+learning+something+new." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Full-Stack+Developer;Code.+Build.+Experiment.;Turning+ideas+into+reality.;Learn+something+new." alt="Typing SVG" />
 </p>
 
 <p align="center">
