@@ -78,7 +78,7 @@ From crafting user interfaces to developing APIs and managing databases, I like 
 </p>
 
 <p align="center">
-  <i>"Make it work. Make it better. Keep building. Or if it works, don't touch it—and shut up."</i>
+  <i>"Technically functional, emotionally questionable."</i>
 </p>
 
 <p align="center">
